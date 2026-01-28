@@ -1,0 +1,25 @@
+# Local settings
+settings.local.json
+
+# History and logs
+history.jsonl
+debug/
+file-history/
+shell-snapshots/
+
+# Telemetry and stats
+telemetry/
+statsig/
+
+# IDE specific
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Node modules if any
+node_modules/
